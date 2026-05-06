@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ABDUL WAHAB Intro</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    height:100vh;
+    overflow:hidden;
+    background:linear-gradient(135deg,#001100,#000,#003300);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-family:Arial, sans-serif;
+}
+
+/* Logo */
+.logo{
+    display:flex;
+    gap:8px;
+    font-size:90px;
+    font-weight:900;
+    color:#00ff66;
+}
+
+/* Letter */
+.logo span{
+    opacity:0;
+    transform:translateY(-500px);
+    text-shadow:
+    0 0 10px #00ff66,
+    0 0 25px #00ff66,
+    0 0 45px #00cc44;
+    
+    animation:
+    drop .8s ease forwards,
+    flyleft 1.5s ease forwards;
+}
+
+/* One by One */
+.logo span:nth-child(1){animation-delay:0s,3.2s;}
+.logo span:nth-child(2){animation-delay:.15s,3.35s;}
+.logo span:nth-child(3){animation-delay:.30s,3.5s;}
+.logo span:nth-child(4){animation-delay:.45s,3.65s;}
+.logo span:nth-child(5){animation-delay:.60s,3.8s;}
+.logo span:nth-child(6){animation-delay:.75s,3.95s;}
+.logo span:nth-child(7){animation-delay:.90s,4.1s;}
+.logo span:nth-child(8){animation-delay:1.05s,4.25s;}
+.logo span:nth-child(9){animation-delay:1.20s,4.4s;}
+.logo span:nth-child(10){animation-delay:1.35s,4.55s;}
+.logo span:nth-child(11){animation-delay:1.50s,4.7s;}
+
+/* Drop */
+@keyframes drop{
+    0%{
+        opacity:0;
+        transform:translateY(-500px);
+    }
+    100%{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+/* Left Run */
+@keyframes flyleft{
+    0%{
+        transform:translateX(0);
+        opacity:1;
+    }
+    100%{
+        transform:translateX(-1500px);
+        opacity:0;
+    }
+}
+
+/* Full page black cover */
+.cover{
+    position:fixed;
+    inset:0;
+    background:#000;
+    opacity:0;
+    animation:showpage 1s ease forwards;
+    animation-delay:6s;
+}
+
+/* Second Page */
+
+
+
+
+<style>
+body{
+    margin:0;
+    padding:0;
+    background:linear-gradient(135deg,#021b12,#064d2c,#0a7d45);
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-family:Arial, sans-serif;
+}
+
+.overlay{
+    position:fixed;
+    width:100%;
+    height:100%;
+    background:rgba(0,0,0,0.6);
+}
+
+.box{
+    position:relative;
+    background:rgba(255,255,255,0.08);
+    backdrop-filter:blur(12px);
+    padding:35px;
+    width:380px;
+    border-radius:25px;
+    text-align:center;
+    box-shadow:0 0 25px rgba(0,255,120,0.4);
+    color:white;
+    z-index:10;
+    animation:pop 0.8s ease;
+}
+
+@keyframes pop{
+    from{transform:scale(0.5); opacity:0;}
+    to{transform:scale(1); opacity:1;}
+}
+
+h2{
+    font-size:28px;
+    margin-bottom:15px;
+    color:#00ff88;
+}
+
+p{
+    font-size:18px;
+    margin-bottom:20px;
+}
+
+button{
+    background:linear-gradient(45deg,#00ff88,#00cc66);
+    border:none;
+    padding:12px 25px;
+    border-radius:30px;
+    color:white;
+    font-size:16px;
+    cursor:pointer;
+    box-shadow:0 0 15px rgba(0,255,100,0.5);
+    transition:0.3s;
+}
+
+button:hover{
+    transform:scale(1.1);
+}
+
+.flowers{
+    font-size:28px;
+    margin-bottom:10px;
+}
+
+audio{
+    display:none;
+}
+</style>
+</head>
+<body>
+
+<div class="overlay"></div>
+<div class="box">
+<div class="flowers">🌸🌺🌷</div>
+<h2>💚 Premium Message 💚</h2>
+<p>Welcome Abdul Wahab 😊</p>
+<a href="./home"><button>START NOW</button></a>
+<div class="flowers">🌸🌺🌷</div>
+</div>
+<script>
+function{
+    document.getElementById;
+}
+</script>
+<!-- Put this before </body> -->
+
+<style>
+#greenMsg{
+  position: fixed;
+  top: 40px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: linear-gradient(135deg, #0f9d58, #00c853, #00e676);
+  color: white;
+  padding: 18px 35px;
+  border-radius: 20px;
+  font-size: 20px;
+  font-family: Arial, sans-serif;
+  font-weight: bold;
+  box-shadow: 0 12px 30px rgba(0, 200, 83, 0.35);
+  border: 1px solid rgba(255,255,255,0.2);
+  animation: slideDown 1s ease, glow 2s infinite alternate;
+  z-index: 99999;
+  text-align: center;
+}
+
+.flower{
+  position: fixed;
+  top: -50px;
+  font-size: 25px;
+  animation: fall linear forwards;
+  z-index: 9999;
+}
+
+@keyframes slideDown{
+  from{
+    transform: translate(-50%, -80px);
+    opacity: 0;
+  }
+  to{
+    transform: translate(-50%, 0);
+    opacity: 1;
+  }
+}
+
+@keyframes glow{
+  from{
+    box-shadow: 0 12px 30px rgba(0, 200, 83, 0.35);
+  }
+  to{
+    box-shadow: 0 12px 40px rgba(0, 230, 118, 0.55);
+  }
+}
+
+@keyframes fall{
+  to{
+    transform: translateY(110vh) rotate(360deg);
+    opacity: 0;
+  }
+}
+</style>
+
+
+<script>
+// Message 10 sec baad hide hoga
+setTimeout(function(){
+  document.getElementById("greenMsg").remove();
+},10000);
+
+// Flowers 10 sec tak girenge
+function createFlower(){
+  let flower = document.createElement("div");
+  flower.classList.add("flower");
+  flower.innerHTML = "  🌺";
+  flower.style.left = Math.random() * window.innerWidth + "px";
+  flower.style.animationDuration = (3 + Math.random() * 3) + "s";
+  document.body.appendChild(flower);
+
+  setTimeout(() => {
+    flower.remove();
+  },6000);
+}
+
+let flowerInterval = setInterval(createFlower, 20);
+
+// 10 sec baad flowers stop
+setTimeout(function(){
+  clearInterval(flowerInterval);
+},5000);
+</script>
+
+@keyframes showpage{
+    to{opacity:1;}
+}
+
+@keyframes openpage{
+    to{opacity:1;}
+}
+</style>
+</head>
+<body>
+
+<div class="logo">
+<span>A</span>
+<span>B</span>
+<span>D</span>
+<span>U</span>
+<span>L</span>
+<span>&nbsp;</span>
+<span>W</span>
+<span>A</span>
+<span>H</span>
+<span>A</span>
+<span>B</span>
+</div>
+
+<div class="cover"></div>
+<div class="page2">SECOND PAGE</div>
+
+</body>
+</html>
